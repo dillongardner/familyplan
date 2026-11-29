@@ -8,7 +8,7 @@ from pathlib import Path
 import qrcode
 import qrcode.image.svg
 
-URL = sys.argv[1] if len(sys.argv) > 1 else "https://dillongardner.github.io/familyplan/nrc.html"
+URL = sys.argv[1] if len(sys.argv) > 1 else "https://www.gardner.fyi/familyplan/nrc.html"
 out = Path(__file__).resolve().parent.parent / "qr"
 out.mkdir(exist_ok=True)
 

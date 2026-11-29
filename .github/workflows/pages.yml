@@ -26,7 +26,7 @@ jobs:
         run: |
           mkdir _site
           cp nrc.html style.css _site/
-          cp -r assets _site/
+          mkdir _site/assets && cp assets/background.jpg _site/assets/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
       - id: deployment
