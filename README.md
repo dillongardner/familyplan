@@ -1,6 +1,6 @@
 # familyplan
 
-Static GitHub Pages site: https://dillongardner.github.io/familyplan/nrc.html
+Static GitHub Pages site: https://www.gardner.fyi/familyplan/nrc.html
 
 - `nrc.html`, `style.css` – the page
 - `assets/background.jpg` – placeholder background; replace with your photo (same filename)
